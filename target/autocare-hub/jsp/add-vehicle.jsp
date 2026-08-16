@@ -42,6 +42,10 @@
                 <option value="">Select type</option>
                 <option value="Car">Car</option>
                 <option value="Bike">Bike</option>
+                 <option value="Scooty">Scooty</option>
+                <option value="Truck">Truck</option>
+                <option value="Bus">Bus</option>
+                <option value="Auto">Auto Rickshaw</option>
             </select>
 
             <label>Model Name</label>

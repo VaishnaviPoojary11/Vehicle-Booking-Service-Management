@@ -1,3 +1,4 @@
+
 <%@ page import="java.util.List" %>
 <%@ page import="com.project.model.Vehicle" %>
 <%@ page import="com.project.model.Service" %>
@@ -90,4 +91,4 @@
 <script src="${pageContext.request.contextPath}/js/app.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </body>
-</html>
+</html> 
